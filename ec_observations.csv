@@ -3294,3 +3294,30 @@ date,city,province,temp_max_actual,temp_min_actual,precip_actual,wind_speed_actu
 2026-12-03,Whitehorse,YT,1.4,-9.9,0,19
 2026-12-03,Yellowknife,NT,-11.7,-14.9,0,14
 2026-12-03,Iqaluit,NU,-13,-16.9,0,35
+2026-12-06,Winnipeg,MB,0.7,-4.4,0,9
+2026-12-06,Brandon,MB,-0.2,-6.8,0,27
+2026-12-06,Thompson,MB,-1.6,-24.2,0,19
+2026-12-06,Portage la Prairie,MB,0.3,-6.1,0,20
+2026-12-06,Steinbach,MB,0.3,-8.9,0.2,22
+2026-12-06,Regina,SK,4.2,-10.6,0,25
+2026-12-06,Saskatoon,SK,0.6,-12.6,0,18
+2026-12-06,Calgary,AB,8.7,-8.9,0,37
+2026-12-06,Edmonton,AB,2.3,-8.5,0,11
+2026-12-05,Vancouver,BC,9,7.3,0,5
+2026-12-05,Victoria,BC,9.2,7,0,11
+2026-12-06,Kelowna,BC,4.3,2.3,0,17
+2026-12-06,Toronto,ON,11.8,4.3,16.5,37
+2026-12-06,Ottawa,ON,3.9,-2.4,11.4,23
+2026-12-06,Hamilton,ON,14.9,5.3,11.1,17
+2026-12-06,London,ON,14.2,4.1,13.1,41
+2026-12-06,Montreal,QC,5.2,-1.4,7.1,13
+2026-12-06,Quebec City,QC,1.7,-3.1,0,30
+2026-12-06,Gatineau,QC,3.9,-2.4,11.4,23
+2026-12-06,Halifax,NS,2.3,-2.2,,19
+2026-12-06,Fredericton,NB,1.6,-4.2,0.2,24
+2026-12-06,Moncton,NB,-0.3,-7.3,0,29
+2026-12-06,Charlottetown,PE,1.1,-5.9,0,35
+2026-12-06,St. John's,NL,-0.8,-4.7,0.9,42
+2026-12-06,Whitehorse,YT,-1.1,-4.1,0,13
+2026-12-06,Yellowknife,NT,-10.3,-20.9,0.8,33
+2026-12-06,Iqaluit,NU,-4.7,-16,0,39
